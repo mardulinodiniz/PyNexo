@@ -107,6 +107,12 @@ Agora podes começar a aprender programação, desenvolver projectos e explorar 
 
 Continua a tua aprendizagem com os tutoriais e exercícios disponíveis no PyNexo.
 
+## Mas a tua jornada não termina aqui!
+
+Parabéns! Já instalaste o Python no teu computador, configuraste o ambiente e executaste o teu primeiro programa directamente no terminal do Windows. Agora que já tens o Python instalado, chegou o momento de dar mais um passo na preparação do teu ambiente de desenvolvimento.
+
+À medida que os teus conhecimentos de programação aumentarem, trabalhar exclusivamente com o terminal poderá tornar-se pouco prático, especialmente quando começares a desenvolver projectos com vários ficheiros e linhas de código. Por isso, precisas de uma ferramenta que facilite a escrita, organização, edição e execução dos teus programas. É aqui que entra o Visual Studio Code (VS Code). Para seguir o tutorial de instalação do Visual Studio Code(VS Code), [clique aqui.](vscode.md)
+
 ---
 
 **PyNexo**
